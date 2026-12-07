@@ -55,24 +55,24 @@ BIDDING_OPEN_WARNING_TIME = 15  # Show "bidding open" after this if no bids
 
 # Default Values
 DEFAULT_BASE_PRICE = 2000000  # 20 Lakh base price
-DEFAULT_PURSE = 1250000000  # 125 Crore per team (for retained player calculations)
+DEFAULT_PURSE = 1300000000  # 130 Crore per team (for retained player calculations)
 
 # Auction Data File Path (Excel)
 DEFAULT_AUCTION_FILE = "Auction_list.xlsx"
 
-# Team Configuration - Using official IPL 2026 remaining purse values
-# Source: Official IPL 2026 Salary Cap data
+# Team Configuration - Using official IPL 2027 remaining purse values
+# Source: Official IPL 2027 Salary Cap data (Retained Player List)
 TEAMS = {
-    "MI": 27500000,  # 2.75 Cr remaining
-    "CSK": 434000000,  # 43.4 Cr remaining
-    "RCB": 164000000,  # 16.4 Cr remaining
-    "KKR": 643000000,  # 64.3 Cr remaining
-    "SRH": 255000000,  # 25.5 Cr remaining
-    "RR": 160500000,  # 16.05 Cr remaining
-    "DC": 218000000,  # 21.8 Cr remaining
-    "PBKS": 115000000,  # 11.5 Cr remaining
-    "GT": 129000000,  # 12.9 Cr remaining
-    "LSG": 229500000,  # 22.95 Cr remaining
+    "MI": 326000000,  # 32.6 Cr remaining
+    "CSK": 280500000,  # 28.05 Cr remaining
+    "RCB": 141500000,  # 14.15 Cr remaining
+    "KKR": 416500000,  # 41.65 Cr remaining
+    "SRH": 401500000,  # 40.15 Cr remaining
+    "RR": 270500000,  # 27.05 Cr remaining
+    "DC": 395000000,  # 39.5 Cr remaining
+    "PBKS": 186000000,  # 18.6 Cr remaining
+    "GT": 87500000,  # 8.75 Cr remaining
+    "LSG": 474500000,  # 47.45 Cr remaining
 }
 
 # Maximum squad size (hard limit)
@@ -82,16 +82,16 @@ MAX_OVERSEAS_LIMIT = 8
 # Team Slot Configuration - Available slots and Overseas slots for auction
 # These are REMAINING slots available for buying in auction (not total squad capacity)
 TEAM_SLOTS = {
-    "CSK": {"available": 9, "overseas": 4},
-    "DC": {"available": 8, "overseas": 5},
-    "GT": {"available": 5, "overseas": 4},
-    "KKR": {"available": 13, "overseas": 6},
-    "LSG": {"available": 6, "overseas": 4},
-    "MI": {"available": 5, "overseas": 1},
-    "PBKS": {"available": 4, "overseas": 2},
-    "RCB": {"available": 8, "overseas": 2},
-    "RR": {"available": 9, "overseas": 1},
-    "SRH": {"available": 10, "overseas": 2},
+    "CSK": {"available": 6, "overseas": 2},
+    "DC": {"available": 9, "overseas": 4},
+    "GT": {"available": 3, "overseas": 2},
+    "KKR": {"available": 8, "overseas": 3},
+    "LSG": {"available": 7, "overseas": 3},
+    "MI": {"available": 9, "overseas": 2},
+    "PBKS": {"available": 6, "overseas": 2},
+    "RCB": {"available": 5, "overseas": 1},
+    "RR": {"available": 6, "overseas": 3},
+    "SRH": {"available": 7, "overseas": 3},
 }
 
 

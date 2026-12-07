@@ -38,7 +38,7 @@ Wait for:
 Syncing slash commands globally...
 Slash commands synced!
 Logged in as BotName (ID: xxx)
-Bot is ready! Use /help to see all commands.
+Bot is ready! Use /userhelp or /adminhelp to see all commands.
 ```
 
 Slash commands take 1-2 minutes to appear in Discord after first run.
@@ -47,70 +47,66 @@ Slash commands take 1-2 minutes to appear in Discord after first run.
 
 ## Commands
 
-### Team Assignment (Admin)
+Admin commands work in every channel. User commands are limited to the channels below (once channels are configured with `/setauctionroom`, `/setauctionchat`, `/setauctionteam`, `/setnotifyauction`). See `slash commands.txt` for the full list.
+
+### #auction-room (bidding)
 | Command | Description |
 |---------|-------------|
-| `/assignteam @user TEAM` | Assign user to team |
-| `/unassignteam @user` | Remove assignment |
-| `/showteams` | Show all assignments |
-| `/myteam` | Check your team |
-
-### Bidding
-| Command | Description |
-|---------|-----------|
-| `/bid` | Place bid (auto-detects your team) |
+| `/bid` | Place a bid (auto-detects your team) |
 | `/bidhistory [limit]` | Show recent bid history |
-| `/teamsquad TEAM` | Show players bought by a team |
+| `/teambids TEAM` | Show bid history for a team |
+| `/start` `/stop` `/pause` `/resume` | Auction control (Admin) |
+| `/skip` `/skipset` | Skip current player / set (Admin) |
+| `/soldto TEAM` | Manually finalize sale, 15s cooldown (Admin) |
+| `/unsold` | Mark player unsold (Admin) |
+| `/undobid` `/rollback` | Undo last bid / last sale (Admin) |
+| `/reauction` `/reauctionall` `/reauctionlist` `/reauctionmultiple` | Bring unsold players back (Admin) |
+| `/addplayer` `/addplayers` `/removeplayers` | Edit lists (Admin) |
+| `/loadcsv` `/loadsets` `/loadretained` | Load players / sets / retained players (Admin) |
+| `/moveplayer` `/moveplayers` | Move players between sets (Admin) |
+| `/setcountdowngap` `/setplayergap` `/unsoldtime` `/changebaseprice` | Timing and price settings (Admin) |
+| `/clear` | Clear auction data but keep retained data (Admin) |
 
-### List Management
+### #auction-chat (discussion, no bidding)
 | Command | Description |
 |---------|-------------|
-| `/createlist name` | Create player list |
-| `/addplayer list player` | Add player to list |
-| `/loadcsv list filepath` | Load CSV file |
+| `/myteam` | Check your team |
+| `/squad TEAM` | View a team's squad and purse |
+| `/showteams` | Show all user-team assignments |
 | `/showlists` | Show all lists |
-| `/setorder list1 list2` | Set auction order |
-
-### Auction Control (Admin)
-| Command | Description |
-|---------|-----------|
-| `/start` | Start auction |
-| `/stop` | Stop auction |
-| `/pause` | Pause auction |
-| `/resume` | Resume auction |
-| `/soldto TEAM` | Manually finalize sale (15s cooldown) |
-| `/unsold` | Mark player unsold |
-| `/clear` | Reset everything |
-
-### Admin Actions
-| Command | Description |
-|---------|-----------|
-| `/rollback` | Undo last player sale |
-| `/release TEAM PLAYER` | Release retained player to auction |
-
-### Settings (Admin)
-| Command | Description |
-|---------|-----------|
-| `/setpurse TEAM amount` | Set team purse |
-
-### Info
-| Command | Description |
-|---------|-------------|
 | `/showpurse` | Show team purses |
 | `/status` | Show auction status |
-| `/help` | Show commands |
+| `/allsquads` | Summary of all squads |
+| `/findplayer` | Find a player across lists, squads and sales |
+| `/userhelp` | Show user commands |
+| `/assignteam` `/assignteams` `/unassignteam` | Team assignment (Admin) |
+| `/setpurse` `/resetpurses` | Purse management (Admin) |
+| `/trade` `/swap` | Trades and swaps (Admin) |
+| `/addtosquad` `/release` `/releasemultiple` `/fixduplicates` | Squad management (Admin) |
+| `/setlistorder` | Set auction order of lists (Admin) |
+
+### #auction-notify (announcements and logs)
+| Command | Description |
+|---------|-------------|
+| `/tradelog` | Show all trades |
+| `/showunsold` `/showskipped` | Show unsold / skipped players |
+| `/announce` `/settradechannel` `/setstatschannel` `/adminhelp` | Admin tools |
+
+### #auction-team
+| Command | Description |
+|---------|-------------|
+| `/teamsquad` | Show players in your team |
 
 ---
 
 ## Quick Start
 
-**On First Run:**
-- Bot automatically loads IPL 2025 player list from CSV
-- Retained players added to teams (purses auto-deducted)
-- Ready to auction immediately
-
 **Teams:** MI, CSK, RCB, KKR, SRH, RR, DC, PBKS, GT, LSG  
-**Starting Purse:** 120 Crore (after retained player deductions)
+**Salary cap:** 130 Crore per team. Each team's remaining purse (after retained players and any retention deduction) is set in `config.py` (`TEAMS`) from the official IPL 2027 retained player list.
+
+**Data files:**
+- `retained_players.py` - IPL 2027 retained players per team
+- `Auction_list.xlsx` - IPL 2027 auction list (282 players, 39 sets; overseas players marked with a plane emoji; base price in Lakhs)
 
 ---
 
@@ -119,40 +115,43 @@ Slash commands take 1-2 minutes to appear in Discord after first run.
 **Setup (One-time):**
 ```
 /assignteam @user TEAM    # Assign each user to a team
+/loadretained             # Load retained players into squads
+/loadsets                 # Load the next sets from Auction_list.xlsx
 /showpurse                # Verify purses (adjusted for retained players)
 ```
 
 **Optional - Release Retained Players:**
 ```
 /release MI "Rohit Sharma"    # Release player back to auction
-/teamsquad MI                 # View current squad
+/squad MI                     # View current squad
 ```
 
 **Start Auction:**
 ```
-/start    # Begin auction with auto-loaded player list
+/start
 ```
 
 **During Auction:**
-- Player announced → Users `/bid` to place bids
-- **Timers:**
-  - No bid in 60s → Player goes UNSOLD
-  - After first bid → No bid in 120s → AUTO-SOLD to highest bidder
-  - 20s gap between players
+- Player announced -> Users `/bid` to place bids
+- **Timers** (set in `config.py`, some adjustable with admin commands):
+  - No bid in 60s -> Player goes UNSOLD
+  - After a bid, 15s with no new bid -> SOLD to highest bidder (Going Once / Twice / Thrice warnings)
+  - 5s gap between players
 - **Admin Controls:**
   - `/soldto TEAM` - Manually sell (15s cooldown after last bid)
   - `/unsold` - Mark unsold and skip
+  - `/undobid` - Undo the last bid
   - `/rollback` - Undo last sale if mistake
 
 **View Results:**
 ```
-/teamsquad MI       # Players bought by MI
+/teamsquad          # Your team's players
 /bidhistory 20      # Recent 20 bids
 /showpurse          # Remaining purses
 ```
 
 **Data Saved:**
-- `auction_data.xlsx` - Player | Team | Price | Time
+- `auction_data.xlsx` - Results, team summary, unsold, trade history, squads
 - `auction.db` - Complete database with audit trail
 
 ---

@@ -1,214 +1,225 @@
 """
-Retained Players Data for IPL 2026 (Updated from Official Squad Images)
+Retained Players Data for IPL 2027 (Updated from Official Retained Player List)
 """
 
 # Retained players/Playing Squad with their salaries (in rupees)
-# Source: Official IPL 2026 Squad Images
-# Deduction values in images are in Lakhs (e.g., 340 = 3.4 Cr)
+# Source: Official TATA IPL 2027 - Retained Player List
+# Deduction values are in Lakhs (e.g., 340 = 3.4 Cr)
 # 1 Lakh = 100,000 Rupees, 1 Cr = 100 Lakhs = 10,000,000 Rupees
 RETAINED_PLAYERS = {
-    # CSK: 16 players | 4 overseas | Total: 81.60 Cr | Remaining: 43.40 Cr
+    # CSK: 19 players | 6 overseas | Total: 99.95 Cr | Remaining: 28.05 Cr
     "CSK": [
-        ("Anshul Kamboj", 34000000, False),  # 340 L = 3.4 Cr
-        ("Gurjapneet Singh", 22000000, False),  # 220 L = 2.2 Cr
-        ("Jamie Overton", 15000000, True),  # 150 L = 1.5 Cr *
-        ("MS Dhoni", 40000000, False),  # 400 L = 4 Cr
-        ("Mukesh Choudhary", 3000000, False),  # 30 L
-        ("Nathan Ellis", 20000000, True),  # 200 L = 2 Cr *
-        ("Noor Ahmad", 100000000, True),  # 1000 L = 10 Cr *
-        ("Ramakrishna Ghosh", 3000000, False),  # 30 L
-        ("Sanju Samson", 180000000, False),  # 1800 L = 18 Cr (T)
-        ("Ruturaj Gaikwad", 180000000, False),  # 1800 L = 18 Cr
-        ("Shivam Dube", 120000000, False),  # 1200 L = 12 Cr
-        ("Shreyas Gopal", 3000000, False),  # 30 L
-        ("Syed Khaleel Ahmed", 48000000, False),  # 480 L = 4.8 Cr
+        ("Akeal Hosein", 20000000, True),  # 200 L *
+        ("Anshul Kamboj", 34000000, False),  # 340 L
         ("Ayush Mhatre", 3000000, False),  # 30 L
-        ("Dewald Brevis", 22000000, True),  # 220 L = 2.2 Cr *
+        ("Dewald Brevis", 22000000, True),  # 220 L *
+        ("Gurjapneet Singh", 22000000, False),  # 220 L
+        ("Jack Edwards", 30000000, True),  # 300 L * (T)
+        ("Jamie Overton", 15000000, True),  # 150 L *
+        ("Kartik Sharma", 142000000, False),  # 1420 L
+        ("Liam Livingstone", 60000000, True),  # 600 L * (T)
+        ("Mukesh Choudhary", 3000000, False),  # 30 L
+        ("Noor Ahmad", 100000000, True),  # 1000 L *
+        ("Rahul Chahar", 52000000, False),  # 520 L
+        ("Ramakrishna Ghosh", 3000000, False),  # 30 L
+        ("Ruturaj Gaikwad", 180000000, False),  # 1800 L
+        ("Sanju Samson", 180000000, False),  # 1800 L
+        ("Sarfaraz Khan", 7500000, False),  # 75 L
+        ("Shivam Dube", 120000000, False),  # 1200 L
+        ("Shreyas Gopal", 3000000, False),  # 30 L
         ("Urvil Patel", 3000000, False),  # 30 L
     ],
-    # DC: 17 players | 3 overseas | Total: 103.20 Cr | Remaining: 21.80 Cr
+    # DC: 16 players | 4 overseas | Total: 85.00 Cr | Remaining: 39.50 Cr
     "DC": [
-        ("Abhishek Porel", 40000000, False),  # 400 L = 4 Cr
-        ("Ajay Mandal", 3000000, False),  # 30 L
-        ("Ashutosh Sharma", 38000000, False),  # 380 L = 3.8 Cr
-        ("Axar Patel", 165000000, False),  # 1650 L = 16.5 Cr
-        ("Dushmantha Chameera", 7500000, True),  # 75 L *
-        ("Karun Nair", 5000000, False),  # 50 L
-        ("KL Rahul", 140000000, False),  # 1400 L = 14 Cr
-        ("Kuldeep Yadav", 132500000, False),  # 1325 L = 13.25 Cr
+        ("Ashutosh Sharma", 38000000, False),  # 380 L
+        ("Auqib Dar", 84000000, False),  # 840 L
+        ("Axar Patel", 165000000, False),  # 1650 L
+        ("David Miller", 20000000, True),  # 200 L *
+        ("KL Rahul", 140000000, False),  # 1400 L
+        ("Kyle Jamieson", 20000000, True),  # 200 L *
+        ("Lungisani Ngidi", 20000000, True),  # 200 L *
         ("Madhav Tiwari", 4000000, False),  # 40 L
-        ("Mitchell Starc", 117500000, True),  # 1175 L = 11.75 Cr *
-        ("Mukesh Kumar", 80000000, False),  # 800 L = 8 Cr
-        ("Nitish Rana", 42000000, False),  # 420 L = 4.2 Cr (T)
+        ("Mukesh Kumar", 80000000, False),  # 800 L
+        ("Prithvi Shaw", 7500000, False),  # 75 L
+        ("Rishabh Pant", 150000000, False),  # 1500 L (T)
         ("Sameer Rizvi", 9500000, False),  # 95 L
-        ("T. Natarajan", 107500000, False),  # 1075 L = 10.75 Cr
         ("Tripurana Vijay", 3000000, False),  # 30 L
-        ("Tristan Stubbs", 100000000, True),  # 1000 L = 10 Cr *
+        ("Tristan Stubbs", 100000000, True),  # 1000 L *
         ("Vipraj Nigam", 5000000, False),  # 50 L
+        ("Zeeshan Ansari", 4000000, False),  # 40 L (T)
     ],
-    # GT: 20 players | 4 overseas | Total: 112.10 Cr | Remaining: 12.90 Cr
+    # GT: 22 players | 6 overseas | Total: 121.25 Cr | Remaining: 8.75 Cr
     "GT": [
         ("Anuj Rawat", 3000000, False),  # 30 L
-        ("Glenn Phillips", 20000000, True),  # 200 L = 2 Cr *
-        ("Gurnoor Singh Brar", 13000000, False),  # 130 L = 1.3 Cr
-        ("Ishant Sharma", 7500000, False),  # 75 L
+        ("Ashok Sharma", 9000000, False),  # 90 L
+        ("Glenn Phillips", 20000000, True),  # 200 L *
+        ("Gurnoor Singh Brar", 13000000, False),  # 130 L
+        ("Harshal Patel", 40000000, False),  # 400 L (T)
+        ("Jason Holder", 70000000, True),  # 700 L *
         ("Jayant Yadav", 7500000, False),  # 75 L
-        ("Jos Buttler", 157500000, True),  # 1575 L = 15.75 Cr *
-        ("Kagiso Rabada", 107500000, True),  # 1075 L = 10.75 Cr *
+        ("Jos Buttler", 157500000, True),  # 1575 L *
+        ("Kagiso Rabada", 107500000, True),  # 1075 L *
         ("Kumar Kushagra", 6500000, False),  # 65 L
         ("Manav Suthar", 3000000, False),  # 30 L
-        ("Mohammad Siraj", 122500000, False),  # 1225 L = 12.25 Cr
-        ("Mohd. Arshad Khan", 13000000, False),  # 130 L = 1.3 Cr
+        ("Mohammad Siraj", 122500000, False),  # 1225 L
+        ("Mohd. Arshad Khan", 13000000, False),  # 130 L
         ("Nishant Sindhu", 3000000, False),  # 30 L
-        ("Prasidh Krishna", 95000000, False),  # 950 L = 9.5 Cr
-        ("R. Sai Kishore", 20000000, False),  # 200 L = 2 Cr
-        ("Rahul Tewatia", 40000000, False),  # 400 L = 4 Cr
-        ("Rashid Khan", 180000000, True),  # 1800 L = 18 Cr *
-        ("Sai Sudharsan", 85000000, False),  # 850 L = 8.5 Cr
-        ("Shahrukh Khan", 40000000, False),  # 400 L = 4 Cr
-        ("Shubman Gill", 165000000, False),  # 1650 L = 16.5 Cr
-        ("Washington Sundar", 32000000, False),  # 320 L = 3.2 Cr
+        ("Prasidh Krishna", 95000000, False),  # 950 L
+        ("R. Sai Kishore", 20000000, False),  # 200 L
+        ("Rahul Tewatia", 40000000, False),  # 400 L
+        ("Rashid Khan", 180000000, True),  # 1800 L *
+        ("Sai Sudharsan", 85000000, False),  # 850 L
+        ("Shubman Gill", 165000000, False),  # 1650 L
+        ("Tom Banton", 20000000, True),  # 200 L *
+        ("Washington Sundar", 32000000, False),  # 320 L
     ],
-    # KKR: 12 players | 2 overseas | Total: 60.70 Cr | Remaining: 64.30 Cr
+    # KKR: 17 players | 5 overseas | Total: 82.35 Cr | Remaining: 41.65 Cr
     "KKR": [
-        ("Ajinkya Rahane", 15000000, False),  # 150 L = 1.5 Cr
-        ("Angkrish Raghuvanshi", 30000000, False),  # 300 L = 3 Cr
+        ("Angkrish Raghuvanshi", 30000000, False),  # 300 L
         ("Anukul Roy", 4000000, False),  # 40 L
-        ("Harshit Rana", 40000000, False),  # 400 L = 4 Cr
+        ("Cameron Green", 252000000, True),  # 2520 L *
+        ("Finn Allen", 20000000, True),  # 200 L *
+        ("Harshit Rana", 40000000, False),  # 400 L
+        ("Kartik Tyagi", 3000000, False),  # 30 L
         ("Manish Pandey", 7500000, False),  # 75 L
-        ("Ramandeep Singh", 40000000, False),  # 400 L = 4 Cr
-        ("Rinku Singh", 130000000, False),  # 1300 L = 13 Cr
-        ("Rovman Powell", 15000000, True),  # 150 L = 1.5 Cr *
-        ("Sunil Narine", 120000000, True),  # 1200 L = 12 Cr *
-        ("Umran Malik", 7500000, False),  # 75 L
-        ("Vaibhav Arora", 18000000, False),  # 180 L = 1.8 Cr
-        ("Varun Chakaravarthy", 120000000, False),  # 1200 L = 12 Cr
+        ("Prashant Solanki", 3000000, False),  # 30 L
+        ("Ramandeep Singh", 40000000, False),  # 400 L
+        ("Rinku Singh", 130000000, False),  # 1300 L
+        ("Rovman Powell", 15000000, True),  # 150 L *
+        ("Sarthak Ranjan", 3000000, False),  # 30 L
+        ("Saurabh Dubey", 3000000, False),  # 30 L
+        ("Sunil Narine", 120000000, True),  # 1200 L *
+        ("Tim Seifert", 15000000, True),  # 150 L *
+        ("Vaibhav Arora", 18000000, False),  # 180 L
+        ("Varun Chakaravarthy", 120000000, False),  # 1200 L
     ],
-    # LSG: 19 players | 4 overseas | Total: 102.05 Cr | Remaining: 22.95 Cr
+    # LSG: 18 players | 5 overseas | Total: 82.55 Cr | Remaining: 47.45 Cr
     "LSG": [
-        ("Abdul Samad", 42000000, False),  # 420 L = 4.2 Cr
-        ("Aiden Markram", 20000000, True),  # 200 L = 2 Cr *
+        ("Abdul Samad", 42000000, False),  # 420 L
+        ("Aiden Markram", 20000000, True),  # 200 L *
         ("Akash Singh", 3000000, False),  # 30 L
-        ("Arjun Tendulkar", 3000000, False),  # 30 L (T)
+        ("Akshat Raghuwanshi", 22000000, False),  # 220 L
+        ("Arjun Tendulkar", 3000000, False),  # 30 L
         ("Arshin Kulkarni", 3000000, False),  # 30 L
-        ("Avesh Khan", 97500000, False),  # 975 L = 9.75 Cr
-        ("Ayush Badoni", 40000000, False),  # 400 L = 4 Cr
+        ("Ayush Badoni", 40000000, False),  # 400 L
         ("Digvesh Rathi", 3000000, False),  # 30 L
-        ("Himmat Singh", 3000000, False),  # 30 L
-        ("Manimaran Siddharth", 7500000, False),  # 75 L
-        ("Matthew Breetzke", 7500000, True),  # 75 L *
-        ("Mayank Yadav", 110000000, False),  # 1100 L = 11 Cr
-        ("Md Shami", 100000000, False),  # 1000 L = 10 Cr (T)
-        ("Mitchell Marsh", 34000000, True),  # 340 L = 3.4 Cr *
-        ("Mohsin Khan", 40000000, False),  # 400 L = 4 Cr
-        ("Nicholas Pooran", 210000000, True),  # 2100 L = 21 Cr *
+        ("Josh Inglis", 86000000, True),  # 860 L *
+        ("Kuldeep Yadav", 132500000, False),  # 1325 L (T)
+        ("Mayank Yadav", 110000000, False),  # 1100 L
+        ("Mitchell Marsh", 34000000, True),  # 340 L *
+        ("Mohsin Khan", 40000000, False),  # 400 L
+        ("Mukul Choudhary", 26000000, False),  # 260 L
+        ("Nicholas Pooran", 210000000, True),  # 2100 L *
         ("Prince Yadav", 3000000, False),  # 30 L
-        ("Rishabh Pant", 270000000, False),  # 2700 L = 27 Cr
-        ("Shahbaz Ahmed", 24000000, False),  # 240 L = 2.4 Cr
+        ("Sam Curran", 24000000, True),  # 240 L * (T)
+        ("Shahbaz Ahmed", 24000000, False),  # 240 L
     ],
-    # MI: 20 players | 7 overseas | Total: 122.25 Cr | Remaining: 2.75 Cr
+    # MI: 16 players | 6 overseas | Total: 97.40 Cr | Remaining: 32.60 Cr
     "MI": [
-        ("Allah Ghazanfar", 48000000, True),  # 480 L = 4.8 Cr *
+        ("Arshdeep Singh", 180000000, False),  # 1800 L (T)
         ("Ashwani Kumar", 3000000, False),  # 30 L
         ("Corbin Bosch", 7500000, True),  # 75 L *
-        ("Deepak Chahar", 92500000, False),  # 925 L = 9.25 Cr
-        ("Hardik Pandya", 163500000, False),  # 1635 L = 16.35 Cr
-        ("Jasprit Bumrah", 180000000, False),  # 1800 L = 18 Cr
-        ("Mayank Markande", 3000000, False),  # 30 L (T)
-        ("Mitchell Santner", 20000000, True),  # 200 L = 2 Cr *
-        ("Naman Dhir", 52500000, False),  # 525 L = 5.25 Cr
+        ("Jasprit Bumrah", 180000000, False),  # 1800 L
+        ("Mitchell Santner", 20000000, True),  # 200 L *
+        ("Naman Dhir", 52500000, False),  # 525 L
+        ("Quinton de Kock", 10000000, True),  # 100 L *
         ("Raghu Sharma", 3000000, False),  # 30 L
         ("Raj Angad Bawa", 3000000, False),  # 30 L
-        ("Robin Minz", 6500000, False),  # 65 L
-        ("Rohit Sharma", 163000000, False),  # 1630 L = 16.3 Cr
-        ("Ryan Rickelton", 10000000, True),  # 100 L = 1 Cr *
-        ("Shardul Thakur", 20000000, False),  # 200 L = 2 Cr (T)
-        ("Sherfane Rutherford", 26000000, True),  # 260 L = 2.6 Cr * (T)
-        ("Suryakumar Yadav", 163500000, False),  # 1635 L = 16.35 Cr
-        ("Tilak Varma", 80000000, False),  # 800 L = 8 Cr
-        ("Trent Boult", 125000000, True),  # 1250 L = 12.5 Cr *
-        ("Will Jacks", 52500000, True),  # 525 L = 5.25 Cr *
+        ("Rohit Sharma", 163000000, False),  # 1630 L
+        ("Ryan Rickelton", 10000000, True),  # 100 L *
+        ("Shardul Thakur", 20000000, False),  # 200 L
+        ("Sherfane Rutherford", 26000000, True),  # 260 L *
+        ("Suryakumar Yadav", 163500000, False),  # 1635 L
+        ("Tilak Varma", 80000000, False),  # 800 L
+        ("Will Jacks", 52500000, True),  # 525 L *
     ],
-    # PBKS: 21 players | 6 overseas | Total: 113.50 Cr | Remaining: 11.50 Cr
+    # PBKS: 19 players | 6 overseas | Total: 111.40 Cr | Remaining: 18.60 Cr
     "PBKS": [
-        ("Arshdeep Singh", 180000000, False),  # 1800 L = 18 Cr
-        ("Azmatullah Omarzai", 24000000, True),  # 240 L = 2.4 Cr *
+        ("Azmatullah Omarzai", 24000000, True),  # 240 L *
+        ("Ben Dwarshuis", 44000000, True),  # 440 L *
+        ("Cooper Connolly", 30000000, True),  # 300 L *
+        ("Hardik Pandya", 180000000, False),  # 1800 L (T)
         ("Harnoor Pannu", 3000000, False),  # 30 L
-        ("Harpreet Brar", 15000000, False),  # 150 L = 1.5 Cr
-        ("Lockie Ferguson", 20000000, True),  # 200 L = 2 Cr *
-        ("Marco Jansen", 70000000, True),  # 700 L = 7 Cr *
-        ("Marcus Stoinis", 110000000, True),  # 1100 L = 11 Cr *
-        ("Mitch Owen", 30000000, True),  # 300 L = 3 Cr *
+        ("Harpreet Brar", 15000000, False),  # 150 L
+        ("Marco Jansen", 70000000, True),  # 700 L *
+        ("Marcus Stoinis", 110000000, True),  # 1100 L *
         ("Musheer Khan", 3000000, False),  # 30 L
-        ("Nehal Wadhera", 42000000, False),  # 420 L = 4.2 Cr
-        ("Prabhsimran Singh", 40000000, False),  # 400 L = 4 Cr
-        ("Priyansh Arya", 38000000, False),  # 380 L = 3.8 Cr
-        ("Pyla Avinash", 3000000, False),  # 30 L
-        ("Shashank Singh", 55000000, False),  # 550 L = 5.5 Cr
-        ("Shreyas Iyer", 267500000, False),  # 2675 L = 26.75 Cr
+        ("Prabhsimran Singh", 40000000, False),  # 400 L
+        ("Priyansh Arya", 38000000, False),  # 380 L
+        ("Shashank Singh", 55000000, False),  # 550 L
+        ("Shreyas Iyer", 267500000, False),  # 2675 L
         ("Suryansh Shedge", 3000000, False),  # 30 L
         ("Vishnu Vinod", 9500000, False),  # 95 L
-        ("Vyshak Vijaykumar", 18000000, False),  # 180 L = 1.8 Cr
+        ("Vyshak Vijaykumar", 18000000, False),  # 180 L
         ("Xavier Bartlett", 8000000, True),  # 80 L *
-        ("Yash Thakur", 16000000, False),  # 160 L = 1.6 Cr
-        ("Yuzvendra Chahal", 180000000, False),  # 1800 L = 18 Cr
+        ("Yash Thakur", 16000000, False),  # 160 L
+        ("Yuzvendra Chahal", 180000000, False),  # 1800 L
     ],
-    # RR: 16 players | 7 overseas | Total: 108.95 Cr | Remaining: 16.05 Cr
+    # RR: 19 players | 5 overseas | Total: 102.95 Cr | Remaining: 27.05 Cr
     "RR": [
-        ("Dhruv Jurel", 140000000, False),  # 1400 L = 14 Cr
-        ("Donovan Ferreira", 10000000, True),  # 100 L = 1 Cr * (T)
-        ("Jofra Archer", 125000000, True),  # 1250 L = 12.5 Cr *
-        ("Kwena Maphaka", 15000000, True),  # 150 L = 1.5 Cr *
-        ("Lhuan-Dre Pretorious", 3000000, True),  # 30 L *
-        ("Nandre Burger", 35000000, True),  # 350 L = 3.5 Cr *
-        ("Ravindra Jadeja", 140000000, False),  # 1400 L = 14 Cr (T)
-        ("Riyan Parag", 140000000, False),  # 1400 L = 14 Cr
-        ("Sam Curran", 24000000, True),  # 240 L = 2.4 Cr * (T)
-        ("Sandeep Sharma", 40000000, False),  # 400 L = 4 Cr
-        ("Shimron Hetmyer", 110000000, True),  # 1100 L = 11 Cr *
+        ("Aman Rao Perala", 3000000, False),  # 30 L
+        ("Brijesh Sharma", 3000000, False),  # 30 L
+        ("Dasun Shanaka", 20000000, True),  # 200 L *
+        ("Dhruv Jurel", 140000000, False),  # 1400 L
+        ("Donovan Ferreira", 10000000, True),  # 100 L *
+        ("Jofra Archer", 125000000, True),  # 1250 L *
+        ("Lhuan-dre Pretorius", 3000000, True),  # 30 L *
+        ("Manimaran Siddharth", 7500000, False),  # 75 L (T)
+        ("Mohammed Shami", 80000000, False),  # 800 L (T)
+        ("Nandre Burger", 35000000, True),  # 350 L *
+        ("Ravi Bishnoi", 72000000, False),  # 720 L
+        ("Ravindra Jadeja", 140000000, False),  # 1400 L
+        ("Riyan Parag", 140000000, False),  # 1400 L
+        ("Sandeep Sharma", 40000000, False),  # 400 L
         ("Shubham Dubey", 8000000, False),  # 80 L
-        ("Tushar Deshpande", 65000000, False),  # 650 L = 6.5 Cr
-        ("Vaibhav Suryavanshi", 11000000, False),  # 110 L = 1.1 Cr
-        ("Yashaswi Jaiswal", 180000000, False),  # 1800 L = 18 Cr
-        ("Yudhvir Charak", 3500000, False),  # 35 L
+        ("Sushant Mishra", 9000000, False),  # 90 L
+        ("Vaibhav Sooryavanshi", 11000000, False),  # 110 L
+        ("Yash Raj Punja", 3000000, False),  # 30 L
+        ("Yashasvi Jaiswal", 180000000, False),  # 1800 L
     ],
-    # RCB: 17 players | 6 overseas | Total: 108.60 Cr | Remaining: 16.40 Cr
+    # RCB: 20 players | 7 overseas | Total: 115.85 Cr | Remaining: 14.15 Cr
     "RCB": [
         ("Abhinandan Singh", 3000000, False),  # 30 L
-        ("Bhuvneshwar Kumar", 107500000, False),  # 1075 L = 10.75 Cr
-        ("Devdutt Padikkal", 20000000, False),  # 200 L = 2 Cr
-        ("Jacob Bethell", 26000000, True),  # 260 L = 2.6 Cr *
-        ("Jitesh Sharma", 110000000, False),  # 1100 L = 11 Cr
-        ("Josh Hazlewood", 125000000, True),  # 1250 L = 12.5 Cr *
-        ("Krunal Pandya", 57500000, False),  # 575 L = 5.75 Cr
-        ("Nuwan Thushara", 16000000, True),  # 160 L = 1.6 Cr *
-        ("Phil Salt", 115000000, True),  # 1150 L = 11.5 Cr *
-        ("Rajat Patidar", 110000000, False),  # 1100 L = 11 Cr
-        ("Rasikh Dar", 60000000, False),  # 600 L = 6 Cr
-        ("Romario Shepherd", 15000000, True),  # 150 L = 1.5 Cr *
-        ("Suyash Sharma", 26000000, False),  # 260 L = 2.6 Cr
-        ("Swapnil Singh", 5000000, False),  # 50 L
-        ("Tim David", 30000000, True),  # 300 L = 3 Cr *
-        ("Virat Kohli", 210000000, False),  # 2100 L = 21 Cr
-        ("Yash Dayal", 50000000, False),  # 500 L = 5 Cr
+        ("Bhuvneshwar Kumar", 107500000, False),  # 1075 L
+        ("Devdutt Padikkal", 20000000, False),  # 200 L
+        ("Jacob Duffy", 20000000, True),  # 200 L *
+        ("Jitesh Sharma", 110000000, False),  # 1100 L
+        ("Jordan Cox", 7500000, True),  # 75 L *
+        ("Josh Hazlewood", 125000000, True),  # 1250 L *
+        ("Kanishk Chouhan", 3000000, False),  # 30 L
+        ("Krunal Pandya", 57500000, False),  # 575 L
+        ("Nuwan Thushara", 16000000, True),  # 160 L *
+        ("Phil Salt", 115000000, True),  # 1150 L *
+        ("Rajat Patidar", 110000000, False),  # 1100 L
+        ("Rasikh Dar", 60000000, False),  # 600 L
+        ("Romario Shepherd", 15000000, True),  # 150 L *
+        ("Suyash Sharma", 26000000, False),  # 260 L
+        ("Tim David", 30000000, True),  # 300 L *
+        ("Venkatesh Iyer", 70000000, False),  # 700 L
+        ("Vicky Ostwal", 3000000, False),  # 30 L
+        ("Virat Kohli", 210000000, False),  # 2100 L
+        ("Yash Dayal", 50000000, False),  # 500 L
     ],
-    # SRH: 15 players | 6 overseas | Total: 99.50 Cr | Remaining: 25.50 Cr
+    # SRH: 18 players | 5 overseas | Total: 89.85 Cr | Remaining: 40.15 Cr
     "SRH": [
-        ("Abhishek Sharma", 140000000, False),  # 1400 L = 14 Cr
+        ("Abhishek Sharma", 140000000, False),  # 1400 L
         ("Aniket Verma", 3000000, False),  # 30 L
-        ("Brydon Carse", 10000000, True),  # 100 L = 1 Cr *
-        ("Eshan Malinga", 12000000, True),  # 120 L = 1.2 Cr *
+        ("Brydon Carse", 10000000, True),  # 100 L *
+        ("Eshan Malinga", 12000000, True),  # 120 L *
         ("Harsh Dubey", 3000000, False),  # 30 L
-        ("Harshal Patel", 80000000, False),  # 800 L = 8 Cr
-        ("Heinrich Klaasen", 230000000, True),  # 2300 L = 23 Cr *
-        ("Ishan Kishan", 112500000, False),  # 1125 L = 11.25 Cr
-        ("Jaydev Unadkat", 10000000, False),  # 100 L = 1 Cr
-        ("Kamindu Mendis", 7500000, True),  # 75 L *
-        ("Nitish Kumar Reddy", 60000000, False),  # 600 L = 6 Cr
-        ("Pat Cummins", 180000000, True),  # 1800 L = 18 Cr *
-        ("Smaran Ravichandaran", 3000000, False),  # 30 L
-        ("Travis Head", 140000000, True),  # 1400 L = 14 Cr *
-        ("Zeeshan Ansari", 4000000, False),  # 40 L
+        ("Heinrich Klaasen", 230000000, True),  # 2300 L *
+        ("Ishan Kishan", 112500000, False),  # 1125 L
+        ("Khaleel Ahmed", 48000000, False),  # 480 L (T)
+        ("Krains Fuletra", 3000000, False),  # 30 L
+        ("Nathan Ellis", 20000000, True),  # 200 L * (T)
+        ("Nitish Kumar Reddy", 60000000, False),  # 600 L
+        ("Pat Cummins", 180000000, True),  # 1800 L *
+        ("Praful Hinge", 3000000, False),  # 30 L
+        ("Sakib Hussain", 3000000, False),  # 30 L
+        ("Salil Arora", 15000000, False),  # 150 L
+        ("Shivang Kumar", 3000000, False),  # 30 L
+        ("Smaran Ravichandran", 3000000, False),  # 30 L
+        ("T. Natarajan", 50000000, False),  # 500 L (T)
     ],
 }
 
